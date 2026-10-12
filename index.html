@@ -585,12 +585,10 @@
           <div class="exp-cofull" data-i18n="e1-cofull">AI Customs Tech Startup</div>
           <div class="exp-role"   data-i18n="e1-role">AI &amp; Data Engineer (Part-time)</div>
           <div class="exp-chips">
-            <span class="ec" data-i18n="e1-c1">AI Integration and Development</span>
-            <span class="ec" data-i18n="e1-c2">third-party API integration</span>
-            <span class="ec" data-i18n="e1-c3">AI-powered customs digitalization</span>
-            <span class="ec">Claude API · RAG pipelines</span>
-            <span class="ec" data-i18n="e1-c5">data analysis pipelines</span>
-            <span class="ec" data-i18n="e1-c6">CI/CD · GitHub Actions</span>
+            <span class="ec" data-i18n="e1-c1">ETL pipeline · 300M+ records/year</span>
+            <span class="ec" data-i18n="e1-c2">ClickHouse schema · migration to Supabase (PostgreSQL)</span>
+            <span class="ec" data-i18n="e1-c3">LLM evaluation &amp; migration · Claude API</span>
+            <span class="ec" data-i18n="e1-c4">Next.js/FastAPI platform · Playwright e2e</span>
           </div>
         </div>
 
@@ -728,7 +726,7 @@
           <div class="proj-num">P6</div>
           <div class="proj-title" data-i18n="p6-title">AI Customs Digitalization Platform</div>
           <div class="proj-ctx"   data-i18n="p6-ctx">Aduanapp · AI &amp; Data Engineer · 2025–Present</div>
-          <div class="proj-metric" data-i18n="p6-metric">RAG pipeline · tariff classification · full-stack SaaS · CI/CD</div>
+          <div class="proj-metric" data-i18n="p6-metric">ETL · 300M+ records/year · ClickHouse → Supabase · LLM evaluation</div>
           <div class="proj-chips">
             <span class="sc sc-lang">Node.js</span>
             <span class="sc sc-lang">Python</span>
@@ -736,9 +734,11 @@
             <span class="sc sc-fw">React</span>
             <span class="sc sc-fw">Next.js</span>
             <span class="sc sc-ai">Claude API</span>
+            <span class="sc sc-db">DuckDB</span>
             <span class="sc sc-db">ClickHouse</span>
             <span class="sc sc-db">Supabase</span>
-            <span class="sc sc-arch">RAG Pipeline</span>
+            <span class="sc sc-arch">ETL Pipeline</span>
+            <span class="sc sc-meth">Playwright</span>
             <span class="sc sc-meth">GitHub Actions</span>
           </div>
         </div>
@@ -809,7 +809,6 @@
             <div class="spec-chips">
               <span class="sc sc-ai">Claude API (Anthropic)</span>
               <span class="sc sc-ai">LLM Integration</span>
-              <span class="sc sc-ai">RAG Pipelines</span>
               <span class="sc sc-ai">Prompt Engineering</span>
               <span class="sc sc-ai">Claude Code</span>
               <span class="sc sc-cloud">GCP Vertex AI</span>
@@ -972,11 +971,10 @@ const T = {
     'e1-cofull':'AI Customs Tech Startup',
     'e1-dates':'Jul 2025 – Present',
     'e1-role':'AI &amp; Data Engineer (Part-time)',
-    'e1-c1':'AI Integration and Development',
-    'e1-c2':'third-party API integration',
-    'e1-c3':'AI-powered customs digitalization platform',
-    'e1-c5':'data analysis pipelines',
-    'e1-c6':'CI/CD · GitHub Actions',
+    'e1-c1':'ETL pipeline · 300M+ records/year',
+    'e1-c2':'ClickHouse schema · migration to Supabase (PostgreSQL)',
+    'e1-c3':'LLM evaluation &amp; migration · Claude API',
+    'e1-c4':'Next.js/FastAPI platform · Playwright e2e',
 
     'e2-dates':'Jan 2020 – May 2025',
     'e2-role':'Technology Director (Senior Engineering Manager)',
@@ -1021,7 +1019,7 @@ const T = {
     'p5-metric':'~40 dashboards · Finance, Ops, Executive · ~60K→120K tx/mo',
     'p6-title':'AI Customs Digitalization Platform',
     'p6-ctx':'Aduanapp · AI &amp; Data Engineer · 2025–Present',
-    'p6-metric':'RAG pipeline · tariff classification · full-stack SaaS · CI/CD',
+    'p6-metric':'ETL · 300M+ records/year · ClickHouse → Supabase · LLM evaluation',
     'p7-title':'ISO 27001 ISMS Implementation',
     'p7-ctx':'ITCE · Technology Director · 2016–2024',
     'p7-metric':'ISO 27001:2013 certified → transitioned to :2022 (2024) · ~60 security controls · 3 audits/yr (2 internal, 1 external) · 15+ audits total',
@@ -1079,11 +1077,10 @@ const T = {
     'e1-cofull':'Startup de IA para Comercio Exterior',
     'e1-dates':'Jul 2025 – Presente',
     'e1-role':'AI &amp; Data Engineer (Part-time)',
-    'e1-c1':'Integración de IA y Desarrollo',
-    'e1-c2':'integración de APIs de terceros',
-    'e1-c3':'plataforma de digitalización aduanera con IA',
-    'e1-c5':'pipelines de análisis de datos',
-    'e1-c6':'CI/CD · GitHub Actions',
+    'e1-c1':'pipeline ETL · 300M+ registros/año',
+    'e1-c2':'esquema ClickHouse · migración a Supabase (PostgreSQL)',
+    'e1-c3':'evaluación y migración de LLM · Claude API',
+    'e1-c4':'plataforma Next.js/FastAPI · Playwright e2e',
 
     'e2-dates':'Ene 2020 – May 2025',
     'e2-role':'Director de Tecnología (Senior Engineering Manager)',
@@ -1128,7 +1125,7 @@ const T = {
     'p5-metric':'~40 dashboards · Finanzas, Ops, Dirección · ~60K→120K tx/mes',
     'p6-title':'Plataforma de Digitalización Aduanera con IA',
     'p6-ctx':'Aduanapp · AI &amp; Data Engineer · 2025–Presente',
-    'p6-metric':'Pipeline RAG · clasificación arancelaria · SaaS full-stack · CI/CD',
+    'p6-metric':'ETL · 300M+ registros/año · ClickHouse → Supabase · evaluación de LLM',
     'p7-title':'Implementación SGSI ISO 27001',
     'p7-ctx':'ITCE · Director de Tecnología · 2016–2024',
     'p7-metric':'Certificación ISO 27001:2013 → transición a :2022 (2024) · ~60 controles de seguridad · 3 auditorías/año (2 internas, 1 externa) · 15+ auditorías total',
